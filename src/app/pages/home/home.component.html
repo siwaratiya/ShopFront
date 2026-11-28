@@ -239,7 +239,7 @@
             <div class="session-info">
               <div class="session-name">{{ session.clientName }}</div>
               <div class="session-date">{{ session.createdAt | date:'dd/MM/yyyy' }}</div>
-              <div class="session-msgs">{{ session.messages?.length || 0 }} message(s)</div>
+              <div class="session-msgs">{{ session.messages.length || 0 }} message(s)</div>
             </div>
           </div>
           
